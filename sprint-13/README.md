@@ -27,7 +27,7 @@
 | 12.03 | - CS Daily (HTTP 기본, 정규화) <br/> - GC 학습 (GC은 왜 필요한가? GC 튜닝은 언제 왜 필요한가? GC의 자동 최적화) <br/> - 이력서 수정 (피드백 반영) <br/> - [단디] 식사 기록 및 영양 분석 v2 고도화 재설계                                                                                 |     |
 | 12.04 | - GC 학습 (Generational GC 심화) <br/> - CS Daily (프로세스 상태와 스케줄링 개요, 데드락 4조건) <br/> - 백준 (16234번/인구 이동) 문제 풀이                                                                                                                        |     |
 | 12.06 | - 무중단 배포 설계 멘토링 <br/> - CS Daily (MVC 요청 흐름, 객체는 어디에 - 스택 vs 힙) <br/> - 면접 준비 (1분 자기소개, Nyummy, Weave, 기술 블로그)                                                                                                                   |     |
-| 12.07 | - GC 학습 (객체 생성과 TLAB, -Xmx, -Xms, Generation size) <br/> - CS Daily (스택·큐, DNS 동작)                                                                                                                                               |     |
+| 12.07 | - GC 학습 (객체 생성과 TLAB, -Xmx, -Xms, Generation size) <br/> - CS Daily (스택·큐, DNS 동작) <br/> - 기술 블로그 (우아한 형제들 Task Queue, 토스 Cache 도입기, 올리브영 오버엔지니어링)                                                                               |     |
 
 ## Related Links
 - GitHub:
